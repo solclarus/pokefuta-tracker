@@ -12,5 +12,6 @@ dist/
 # os / editor
 .DS_Store
 
-# wrangler
+# wrangler / cf
 .wrangler/
+.cloudflare/
